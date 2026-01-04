@@ -1,0 +1,46 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Sample DiT",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/sample.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "--model", "DiT-XL/2",
+                "--vae", "mse",
+                "--image-size", "256",
+                "--num-classes", "1000",
+                "--cfg-scale", "4.0",
+                "--num-sampling-steps", "250",
+                "--seed", "0"
+            ]
+        },
+        {
+            "name": "Python: Sample DiT (512x512)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/sample.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "--model", "DiT-XL/2",
+                "--image-size", "512",
+                "--seed", "0"
+            ]
+        },
+        {
+            "name": "Python: Sample DiT (10 steps)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/sample.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "--num-sampling-steps", "10"
+            ]
+        }
+    ]
+}
